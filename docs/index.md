@@ -44,13 +44,20 @@
 ```
 第 0 章  Ray 全景地图        —— 为什么需要 Ray，生态全貌
 第 1 章  Ray Core 基础        —— Task / Actor / ObjectRef / 对象存储
+第 2.5 章 Ray Core 进阶       —— 序列化、对象溢出、runtime_env、作业提交
 第 2 章  集群与调度           —— Head/Worker、GCS、raylet、Placement Group
 第 3 章  Ray Data            —— 分布式数据处理，和 Spark 对比
+第 3.5 章 Ray Data 清洗实战   —— 完整清洗流水线代码
 第 4 章  Ray Train           —— 分布式训练，和 torchrun/FSDP 对比
 第 5 章  Ray Tune            —— 超参搜索
 第 6 章  Ray Serve           —— 在线推理与 Judge 服务
-第 7 章  Ray 与 LLM/RL       —— rollout、verl、agent 沙盒、数据流水线
+第 6.5 章 KubeRay 部署实战    —— RayCluster / RayJob / RayService
+第 7 章  Ray 与 LLM/RL       —— rollout、刷数提报的 Ray 视角
+第 7.5 章 verl 架构详解       —— Worker Group、Hybrid Engine、GRPO
+第 7.6 章 RLlib 与传统 RL     —— 通用 RL 框架与 LLM RL 的区别
+第 8.5 章 生态集成            —— HDFS/Arrow/Spark/vLLM
 第 8 章  生产实践与排障       —— OOM、调度慢、GPU 利用率、常见坑
+第 11 章 常见问答与自测       —— Q&A 与自测题
 第 9 章  术语表
 第 10 章 学习路径与资源
 ```

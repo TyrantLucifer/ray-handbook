@@ -40,16 +40,23 @@ nav:
       - Ray 全景地图: 00-overview.md
   - 核心:
       - Ray Core 基础: 01-ray-core.md
+      - Ray Core 进阶: 02b-ray-core-advanced.md
       - 集群与调度: 02-cluster.md
   - 数据与训练:
       - Ray Data: 03-ray-data.md
+      - Ray Data 清洗实战: 03b-ray-data-practice.md
       - Ray Train: 04-ray-train.md
       - Ray Tune: 05-ray-tune.md
   - 服务与 RL:
       - Ray Serve: 06-ray-serve.md
+      - KubeRay 部署实战: 06b-kuberay-deploy.md
       - Ray 与 LLM/RL: 07-rl-and-llm.md
+      - verl 架构详解: 07b-verl-architecture.md
+      - RLlib 与传统 RL: 07c-ray-rllib.md
   - 附录:
+      - 生态集成: 08b-ray-ecosystem.md
       - 生产实践与排障: 08-production.md
+      - 常见问答与自测: 11-faq-interview.md
       - 术语表: 09-glossary.md
       - 学习路径与资源: 10-learning-path.md
 

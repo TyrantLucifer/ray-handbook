@@ -7,14 +7,16 @@
 
 ## 本书讲什么
 
-- **Ray Core**：Task / Actor / ObjectRef / 对象存储 / 动态任务图
+- **Ray Core**：Task / Actor / ObjectRef / 对象存储 / 动态任务图 / 进阶特性
 - **集群与调度**：Head/Worker、GCS、raylet、Placement Group、KubeRay
-- **Ray Data**：分布式数据处理，和 Spark 的关系
+- **Ray Data**：分布式数据处理，含完整清洗实战
 - **Ray Train**：分布式训练，和 torchrun/FSDP 的关系
 - **Ray Tune**：超参搜索
 - **Ray Serve**：在线推理与 Judge 服务
-- **Ray 与 LLM/RL**：rollout、verl、agent 沙盒、数据清洗流水线
-- **生产实践与排障**、术语表、学习路径
+- **KubeRay 部署**：RayCluster / RayJob / RayService
+- **Ray 与 LLM/RL**：rollout、verl 架构详解、RLlib、刷数提报的 Ray 视角
+- **生态集成**：HDFS / Arrow / Spark / vLLM
+- **生产实践与排障**、**常见问答与自测**、术语表、学习路径
 
 ## 怎么读
 
