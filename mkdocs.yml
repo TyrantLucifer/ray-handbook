@@ -41,6 +41,7 @@ nav:
   - 核心:
       - Ray Core 基础: 01-ray-core.md
       - Ray Core 进阶: 02b-ray-core-advanced.md
+      - 源码级调度流程: 02c-ray-scheduling-internals.md
       - 集群与调度: 02-cluster.md
   - 数据与训练:
       - Ray Data: 03-ray-data.md
@@ -53,6 +54,8 @@ nav:
       - Ray 与 LLM/RL: 07-rl-and-llm.md
       - verl 架构详解: 07b-verl-architecture.md
       - RLlib 与传统 RL: 07c-ray-rllib.md
+      - 刷数平台从 0 到 1: 07d-rollout-platform-0-to-1.md
+      - Ray vs Spark 做 LLM Judge: 07e-ray-vs-spark-llm-judge.md
   - 附录:
       - 生态集成: 08b-ray-ecosystem.md
       - 生产实践与排障: 08-production.md
